@@ -6,8 +6,8 @@
 
 I'm Sanyam. I take products from zero to one, and build the design systems that keep them from falling apart later.
 
-**[Blast Radius](https://github.com/DARKHACK4949/blast-radius)**<br>
-Change one thing in a design system and something else breaks. This shows you what, before it ships.
+**[Blast Radius](https://darkhack4949.github.io/blast-radius/)**<br>
+Change one thing in a design system and something else breaks. This shows you what, before it ships. The code is [here](https://github.com/DARKHACK4949/blast-radius).
 
 **[ERA](https://era-case-study.vercel.app)**<br>
 One design system, several brands, light and dark for each. There's a [Storybook](https://darkhack4949.github.io/Era-Design-Foundation-Story-book/) if you want to poke around.
