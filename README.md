@@ -1,16 +1,17 @@
-## Hi there 👋
+<a href="https://sanyam.space">
+  <img src="./banner.svg" width="100%" alt="Sanyam, product designer. The letter y in the name hangs crooked until a cursor straightens it.">
+</a>
 
-<!--
-**DARKHACK4949/DARKHACK4949** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### If the y bothered you, we'll get along.
 
-Here are some ideas to get you started:
+I'm Sanyam. I take products from zero to one, and build the design systems that keep them from falling apart later.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Blast Radius](https://github.com/DARKHACK4949/blast-radius)**<br>
+Change one thing in a design system and something else breaks. This shows you what, before it ships.
+
+**[ERA](https://era-case-study.vercel.app)**<br>
+One design system, several brands, light and dark for each. There's a [Storybook](https://darkhack4949.github.io/Era-Design-Foundation-Story-book/) if you want to poke around.
+
+I studied computer science, then switched to design. I grew up in Himachal and still miss the mountains.
+
+[sanyam.space](https://sanyam.space) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/sanyamsharma98) &nbsp;·&nbsp; [Email](mailto:sanyamsharma4978@gmail.com)
