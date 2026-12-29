@@ -12,6 +12,12 @@ Change one thing in a design system and something else breaks. This shows you wh
 **[ERA](https://era-case-study.vercel.app)**<br>
 One design system, several brands, light and dark for each. There's a [Storybook](https://darkhack4949.github.io/Era-Design-Foundation-Story-book/) if you want to poke around.
 
+<p>
+  <img src="./badge-pixel-police.svg" width="30%" alt="Pixel Police badge: noticed the y">
+  <img src="./badge-detached-instance.svg" width="30%" alt="Detached Instance badge: we don't talk about it">
+  <img src="./badge-final-v7-final.svg" width="30%" alt="Final_v7_FINAL badge: it was not final">
+</p>
+
 I studied computer science, then switched to design. I grew up in Himachal and still miss the mountains.
 
 [sanyam.space](https://sanyam.space) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/sanyamsharma98) &nbsp;·&nbsp; [Email](mailto:sanyamsharma4978@gmail.com)
